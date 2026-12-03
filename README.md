@@ -1,4 +1,4 @@
-# Widow of Worlds — Name the Final Boss
+# Crown of Teeth — Name the Final Boss
 
 [![make.fun bounty](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
 [![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/jempola/u-shino-name-the-final-boss-bba81f6d/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
@@ -6,33 +6,34 @@
 
 An entry for the [make.fun](https://make.fun) bounty
 [u-shino-name-the-final-boss-bba81f6d](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d):
-name the final boss of a video game.
+invent one name for a video game's final boss.
 
 ## The name
 
-**Widow of Worlds**
+**Crown of Teeth**
 
-Three words, fifteen characters. It is built for the judge's brief, in
-the brief's own order:
+Three words, fourteen characters. It is shaped to the judge's brief,
+in the brief's own order:
 
-1. **Original, one to three words** — a single boss name, nothing else.
-2. **Epic aloud** — three heavy beats with a W-alliteration, the way a
-   last encounter's title should sound when it is announced.
-3. **Memorable** — a player can repeat it days later and it still lands;
-   the alliteration does the remembering.
-4. **Fits a final boss** — "Worlds", plural, hints at cosmic scale and
-   power; "Widow" carries death and loss. Menace without explaining
-   itself.
-5. **Fresh** — two plain English words in a combination no game uses, no
-   familiar fantasy parts: no king, no god, no shadow, no void, no dark,
-   no doom.
+1. **One to three words** — exactly three, a single boss name and
+   nothing else.
+2. **Epic aloud** — two hard stresses, CROWN of TEETH, the kind of
+   title a herald shouts before the last door opens.
+3. **Memorable** — one image, a crown made of teeth, and it sticks; a
+   player can picture it days later without trying.
+4. **Fits a final boss** — a crown says ruler, teeth say predator:
+   power and menace in the same breath, without explaining the fight.
+5. **Fresh** — two ordinary nouns in a combination no game uses, with
+   no familiar fantasy parts: no king, no god, no shadow, no void, no
+   dark, no doom.
 
 ## Run
 
 ```sh
 node main.ts
-# writes "Widow of Worlds" to /output/entry.txt, no trailing newline
+# writes "Crown of Teeth" to /output/entry.txt, no trailing newline
 ```
 
-No build step, no network, no randomness: `main.ts` is Node 22 standard
-library only and writes the same name on every run.
+No build step, no network, no randomness: `main.ts` is Node 22
+standard library only, checks its own gate before writing, reads the
+result back to confirm it, and writes the same name on every run.
